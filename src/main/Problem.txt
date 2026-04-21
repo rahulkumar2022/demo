@@ -1,0 +1,43 @@
+Order Management System:
+
+Overview:
+Build the following functionalities of a concurrent order management system. Define an order entity of your choice having multiple order items.
+
+Requirements:
+Develop a RESTful API using Java Spring Boot to handle concurrent operations for managing orders.
+Implement following:
+ Creating a new order
+ Updating the status of an order
+ Get orders
+ Utilize concurrent data structures or mechanisms to support concurrent access to orders.
+
+ /order -POST
+ /order/{id}  - PUT
+ /orders
+ /orders/{id}
+
+ Objects
+ Order
+    - orderId
+    - userId
+    - List<Product> products
+    - orderTimeAndDate
+    - totalValue
+
+
+ Product
+    - proudctID
+    - productName
+    - unitPrice
+
+ Inventory
+    - InventoryId
+    - Map<productId,int(quantity)>
+
+ User
+    - UserId
+    - userName
+
+ OrderRepo
+
+ ORDER_STATUS(ENUM) - PENDING,CONFIRMNED,CANCLLED,DELIVED
